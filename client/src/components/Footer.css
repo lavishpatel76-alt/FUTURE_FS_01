@@ -1,0 +1,68 @@
+.footer {
+  width: 100%;
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  padding: 30px 24px;
+  position: relative;
+  z-index: 10;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-copy {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.footer-credits {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  font-family: var(--font-display);
+}
+
+.scroll-top-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.scroll-top-btn:hover {
+  background: var(--accent-gradient);
+  border-color: transparent;
+  color: hsl(210, 40%, 98%);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+  transform: translateY(-4px);
+}
+
+.scroll-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Responsiveness */
+@media (max-width: 600px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-right {
+    order: -1; /* Place scroll top at top of footer on mobile */
+  }
+}
